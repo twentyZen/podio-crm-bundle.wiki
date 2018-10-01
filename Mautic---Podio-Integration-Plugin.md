@@ -16,3 +16,5 @@ You may also submit a free text with the submission, e.g. in order to keep track
 
 ## About the initial author
 The plugin is developed by [Software Consulting and Development (twentyZen GmbH)](https://www.twentyzen.com/) in Germany and put under MIT License in October 2018. Feel free to contribute.
+
+twentyZen is official Citrix Podio Partner and Mautic Partner for the managed Cloud Offering and the Community Edition.
